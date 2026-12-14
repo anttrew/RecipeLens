@@ -1,6 +1,7 @@
 
 import json
 import pandas as pd
+from pathlib import Path
 
 from utils import load_queries
 from evaluation.metrics import (
@@ -61,6 +62,7 @@ if __name__ == "__main__":
     qrels = load_qrels()
 
     methods = [
+        "tfidf",
         "bm25",
         "dense",
         "hybrid",
@@ -68,8 +70,31 @@ if __name__ == "__main__":
         "pca_128",
         "ivf_64",
         "fp32",
-        "int8"
-        ]
+        "int8",
+        "bm25_100",
+        "dense_100",
+        "hybrid_100",
+        "bm25_ce_100",
+        "dense_ce_100",
+        "hybrid_ce_20",
+        "hybrid_ce_50",
+        "hybrid_ce_100",
+        "pq_24",
+        "pq_48",
+        "pq_96",
+        "ivfpq_8",
+        "ivfpq_32",
+        "ivfpq_64"
+    ]
+
+    methods += [
+        path.stem.removesuffix("_rankings")
+        for path in sorted(
+            Path("results").glob(
+                "optimized_*_rankings.json"
+            )
+        )
+    ]
 
     results = pd.concat(
         [evaluate(method, queries, qrels) for method in methods],
