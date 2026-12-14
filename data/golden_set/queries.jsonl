@@ -1,0 +1,30 @@
+{"_id":"q01","category":"title","text":"Chocolate chip cookies"}
+{"_id":"q02","category":"title","text":"Classic beef lasagna"}
+{"_id":"q03","category":"title","text":"French onion soup"}
+{"_id":"q04","category":"title","text":"Banana bread"}
+{"_id":"q05","category":"title","text":"Chicken parmesan"}
+{"_id":"q06","category":"ingredients","text":"Chicken with rice and tomatoes"}
+{"_id":"q07","category":"ingredients","text":"Pasta with mushrooms and cream"}
+{"_id":"q08","category":"ingredients","text":"Potatoes with garlic and cheese"}
+{"_id":"q09","category":"ingredients","text":"Dessert with apples and cinnamon"}
+{"_id":"q10","category":"ingredients","text":"Salad with avocado and eggs"}
+{"_id":"q11","category":"method","text":"No-bake chocolate dessert"}
+{"_id":"q12","category":"method","text":"Grilled chicken with vegetables"}
+{"_id":"q13","category":"method","text":"Slow cooked beef stew"}
+{"_id":"q14","category":"method","text":"Steamed fish with herbs"}
+{"_id":"q15","category":"method","text":"Deep fried potato snacks"}
+{"_id":"q16","category":"equipment","text":"Dinner made in a slow cooker"}
+{"_id":"q17","category":"equipment","text":"Chocolate cake made in a microwave"}
+{"_id":"q18","category":"equipment","text":"Breakfast cooked in a skillet"}
+{"_id":"q19","category":"equipment","text":"Fruit smoothie prepared in a blender"}
+{"_id":"q20","category":"equipment","text":"Homemade bread using a bread machine"}
+{"_id":"q21","category":"semantic","text":"A warm comforting meal for a cold winter evening"}
+{"_id":"q22","category":"semantic","text":"Something refreshing to eat on a hot summer day"}
+{"_id":"q23","category":"semantic","text":"An easy dessert to bring to a party"}
+{"_id":"q24","category":"semantic","text":"A hearty breakfast for a weekend morning"}
+{"_id":"q25","category":"semantic","text":"A simple homemade dinner for the whole family"}
+{"_id":"q26","category":"constraints","text":"Chocolate dessert without eggs"}
+{"_id":"q27","category":"constraints","text":"Pasta with cheese but without tomatoes"}
+{"_id":"q28","category":"constraints","text":"Vegetarian soup with beans"}
+{"_id":"q29","category":"constraints","text":"Dessert that does not require an oven"}
+{"_id":"q30","category":"constraints","text":"Homemade cookies without butter"}
