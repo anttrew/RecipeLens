@@ -1,0 +1,1562 @@
+{
+  "q01": [
+    {
+      "id": "14ba23048a10e9b03c46980ef809a3c3add2d4d9b590f406042d2af2e0d7ec3d",
+      "title": "Chocolate Chip Cookies",
+      "score": 0.7726563215255737
+    },
+    {
+      "id": "11c9d2e3fe4c07c04a47ad8edc24f9b52aa1a79dcc3bc4d4007502dbc66ff79c",
+      "title": "World'S Best Chocolate Chip Cookies",
+      "score": 0.7686160802841187
+    },
+    {
+      "id": "0852d641ab11b309f764dc82d90bbb4a06f4eb8a46ad7aac1b8fa3b82cf54e48",
+      "title": "Chocolate Chip Cookies (2)",
+      "score": 0.7679318785667419
+    },
+    {
+      "id": "342c40dfd3f9bda5e0540e50477279a769090597fa4c2c583044d9f3ac0e560f",
+      "title": "Chocolate Chip Cookies",
+      "score": 0.7678968906402588
+    },
+    {
+      "id": "348aa930df127503ec608c7952c71c7de9c9ddeda773aa395c6a95dce1d94621",
+      "title": "Chocolate Chip Cookies(Yield: 2 Dozen Cookies)",
+      "score": 0.7644861936569214
+    },
+    {
+      "id": "268af89afc8360fefeea770452922a78d92b9844d1e965caddc27a3fa6b32f14",
+      "title": "Chocolate Chip Cookies",
+      "score": 0.7631056904792786
+    },
+    {
+      "id": "1687c63a833ca5c6dfcc37f7b0b64650908632d211fd7fa36bfbf1899395ca2c",
+      "title": "Best Chocolate Chip Cookies",
+      "score": 0.7626350522041321
+    },
+    {
+      "id": "0d2eec484e2380c871a897ac41e9f7c4ee9b8fa28e820292493555f0a4f63b45",
+      "title": "Chocolate Chip Cookies",
+      "score": 0.7615978121757507
+    },
+    {
+      "id": "2f6ddcc3d37ffef4dfdbf6b5fcb1fabfeca53780a2e2880c1b84096e889ed4a4",
+      "title": "Chocolate Chip Cookies",
+      "score": 0.7615733742713928
+    },
+    {
+      "id": "2fc70326e05453410f4f6446f6224c4c1082c6e21946a1d92ecaf8b58a480e5a",
+      "title": "Chocolate Chip Cookies",
+      "score": 0.7593727111816406
+    }
+  ],
+  "q02": [
+    {
+      "id": "14844e9f26f66a691558794f5e1dd497e80760ceda68cf1f27ff1d692a28d57e",
+      "title": "Easy Lasagna",
+      "score": 0.7027660608291626
+    },
+    {
+      "id": "34340870d9246c3150c41a5a0f15cbb39f3a1c986cb8755832b0a0fb9b763669",
+      "title": "Lasagna",
+      "score": 0.7000139951705933
+    },
+    {
+      "id": "0bb88d776c106b428fbd834e7f62eca6b4b72b5d4b0f77a8e823f293b45e6c5f",
+      "title": "Lasagna",
+      "score": 0.6975257396697998
+    },
+    {
+      "id": "21b573e09b47e6719175318090e617518b4a85fc5496aa50084ab80db0ef4e57",
+      "title": "Lasagna",
+      "score": 0.6942760944366455
+    },
+    {
+      "id": "0889b17c221c806d6919dc0f1a3e7bebab0439e7f5302346b41387bd4874066c",
+      "title": "Lasagna",
+      "score": 0.6927261352539062
+    },
+    {
+      "id": "2a001c1abbcb37c6aaaaee6d6253ed350f8cb195e86796fddfa27593d9259c38",
+      "title": "Lasagna",
+      "score": 0.6917461156845093
+    },
+    {
+      "id": "1a006a064a176adb04d46c3950960e6e2d3599205470810ae3db3115f1da544d",
+      "title": "Lasagna Toss",
+      "score": 0.6917132139205933
+    },
+    {
+      "id": "0c70e7a7174086d6866184c14cf30be60849f5199de39ce3f339dc0a99516767",
+      "title": "Lasagna",
+      "score": 0.6910825967788696
+    },
+    {
+      "id": "164880162ff3ddc1608ebe406aa93a742d061a7d913e6f0328051026caba1626",
+      "title": "Lasagna",
+      "score": 0.6907285451889038
+    },
+    {
+      "id": "364acb3751c06523b0b533bec078b39cf90d6c5d2959042a1406493b5552418a",
+      "title": "Lasagna",
+      "score": 0.6900945901870728
+    }
+  ],
+  "q03": [
+    {
+      "id": "1b979fc05e9fd1e0eef47d2c77cb8501a52082eb40f7f070894d387ed6cc34bd",
+      "title": "French Onion Soup",
+      "score": 0.7741349935531616
+    },
+    {
+      "id": "33ea363477007382724b2083510d70e5efe84782da0b90c015decc16d8dcc470",
+      "title": "Easy French Onion Soup",
+      "score": 0.7709744572639465
+    },
+    {
+      "id": "12acba2f04692add608c1eb1c606a4adfd876a85781d1568ec7312d440330ac8",
+      "title": "French Onion Soup",
+      "score": 0.770526111125946
+    },
+    {
+      "id": "37d118f9608ac29947c57cc4435727fbdf28b5ea44ff18917ca951727b36882b",
+      "title": "French Onion Soup",
+      "score": 0.770488977432251
+    },
+    {
+      "id": "327814aa164c9bced8440d419db66829aec8488d48d7e1679930680c002c638c",
+      "title": "French Onion Soup",
+      "score": 0.7671248316764832
+    },
+    {
+      "id": "1d0768c40397defc2962eff62ee789f6ad52deb0b2d6813e2a00df7a5e9db277",
+      "title": "French Onion Soup",
+      "score": 0.7641969919204712
+    },
+    {
+      "id": "0a70952c0db7946117b47798ce1ada0bf67b689577668642b573181df642619f",
+      "title": "French Onion Soup",
+      "score": 0.7641675472259521
+    },
+    {
+      "id": "257761bd300e1565a6f155ddca7a0f4126252d37e8b43157ec7598cde9f77f71",
+      "title": "French Onion Soup",
+      "score": 0.7603476047515869
+    },
+    {
+      "id": "089d0710fcc42ef52b493dcb52201660b41787e41642e263ed66393096bdb23d",
+      "title": "French Onion Soup",
+      "score": 0.7585998773574829
+    },
+    {
+      "id": "1cdd5ba77d6ef4b34a57098bbaf9df7c3e9ff4371ee4e120aa9f03794b198c56",
+      "title": "French Onion Soup",
+      "score": 0.7566893100738525
+    }
+  ],
+  "q04": [
+    {
+      "id": "2e536107ce77601d3c3e9b0475d30483ed67ae1c22e4d396ca4c40b10e2cb874",
+      "title": "Banana Bread",
+      "score": 0.7124946117401123
+    },
+    {
+      "id": "2df6bef510e68596ef3ff7fc1c3c5dfbb39c4a7e1f55a9b29f5963455e8e5d4b",
+      "title": "Banana Bread 1 Recipe",
+      "score": 0.7078136205673218
+    },
+    {
+      "id": "1cea4580640dd58a29fddc90121586a024d411e6aa18b1bb80d26ce7d7a5f313",
+      "title": "Banana Bread",
+      "score": 0.7044440507888794
+    },
+    {
+      "id": "33f280b4c74aef3c10285779f9a1e48f6b0bea44d223fa9ff50276ed0b8ce578",
+      "title": "Banana Bread",
+      "score": 0.7037830352783203
+    },
+    {
+      "id": "2e99c75780b4290507cd2faf9f8a526bda6065cc23b2834619c56008da5e46f4",
+      "title": "Banana Bread",
+      "score": 0.70318603515625
+    },
+    {
+      "id": "1e99af972aa2b4c018793338053442a1a9cea6ad5f72932670b77f54403c42f7",
+      "title": "Banana Bread",
+      "score": 0.7022327184677124
+    },
+    {
+      "id": "084e9b80a884e2b233e998f53bc9dceab9d6fbcfac97a9bddd72fc475f19cb7c",
+      "title": "Banana Bread",
+      "score": 0.7019362449645996
+    },
+    {
+      "id": "004f618e5379e784d2d214d079eb0582b2e8592d1bd523caed4c2cccfe50e9ce",
+      "title": "Banana Bread",
+      "score": 0.7008503675460815
+    },
+    {
+      "id": "017c88ac1ad3743b0cf02f232ba58526995197f3381cf83e653f46017c6e8e0f",
+      "title": "Banana Bread",
+      "score": 0.7004648447036743
+    },
+    {
+      "id": "2c434ec6161ccbc8fbffada783566b169e82be9d84a7501d94fa1c84e8e6784e",
+      "title": "Banana Bread",
+      "score": 0.7003705501556396
+    }
+  ],
+  "q05": [
+    {
+      "id": "02b7b009144a39372ab9a0aeaf72c458c114a215923648d162bbf499ec4c26a8",
+      "title": "Chicken Parmesan",
+      "score": 0.7286775708198547
+    },
+    {
+      "id": "2780d08a2d363e07ee208af54e672113c8703ff23682cd07912e964b4bb7148d",
+      "title": "Chicken Parmesan Recipe",
+      "score": 0.7266980409622192
+    },
+    {
+      "id": "0ebb2014b23cf56ed42205698da188f8e64765dd9892dd24b9d5c9af0c8e181e",
+      "title": "Herbed Parmesan Chicken Recipe",
+      "score": 0.7218225598335266
+    },
+    {
+      "id": "3434d15cd84cca09d21ac6e6619a089a019fdea07c02f1f0cb808748f699e693",
+      "title": "Parmesan Chicken",
+      "score": 0.7145739793777466
+    },
+    {
+      "id": "01b76856337d1c9e527bac5ec642adbaeda5d8fa1ebc5ffa20339407a1aafd81",
+      "title": "Parmesan Chicken",
+      "score": 0.7072876691818237
+    },
+    {
+      "id": "3440129153e545dd0a1da2b4d7307999f0c3db7fc6440cb36d17676f5bc8ce9e",
+      "title": "Chicken Parmesan",
+      "score": 0.70582115650177
+    },
+    {
+      "id": "0f70c6a933994e7da1b49dd32a695b91b4a40b7bfdac0d715e6dbb741baf81bf",
+      "title": "Dinner Tonight: Chicken Parmesan Recipe",
+      "score": 0.7039543390274048
+    },
+    {
+      "id": "08403fb19209bb54f9c096b1d25c5c2fba7ee4150e59c83b3c02223ea3c514a8",
+      "title": "Parmesan Chicken",
+      "score": 0.7037006616592407
+    },
+    {
+      "id": "2ab10cdc39238090f77598252fe9200e57dcebb4404b380af3eb03c7b260a3ff",
+      "title": "Parmesan Chicken",
+      "score": 0.7033425569534302
+    },
+    {
+      "id": "180bc67becf689f7f57bfda33bda204d4b7be2f8ad768bc2f245b3037a551d3f",
+      "title": "Easy Chicken Parmesan Recipe",
+      "score": 0.7007018327713013
+    }
+  ],
+  "q06": [
+    {
+      "id": "2e21a7b0e38c299c97940637e19466669f21799357b055fe8b9fe52cdd4c6671",
+      "title": "Chicken With Rice",
+      "score": 0.724616289138794
+    },
+    {
+      "id": "100248fc933f4cf8e8dbbb9051ba3b881f2fa5134bf83ca213c7fc7e09515f69",
+      "title": "Spanish Rice With Chicken",
+      "score": 0.7166538238525391
+    },
+    {
+      "id": "17a77bbe895db68f7993be5ac745fffc1bbc51e6554c4e5d42feba6920086319",
+      "title": "Special Chicken And Rice",
+      "score": 0.6962597370147705
+    },
+    {
+      "id": "26cb46d14aa803728d56c764a054419418a38709361b564d3ca8437cd16ffd30",
+      "title": "Satisfying Chicken And Veggies",
+      "score": 0.6792607307434082
+    },
+    {
+      "id": "198fb14da5cb56e41d5b52c0b02a03005eb4d455598349e74043898099d29e8b",
+      "title": "Chicken And Rice",
+      "score": 0.6713894605636597
+    },
+    {
+      "id": "32e941bbfa386ac7f02f5eeaecdcb5cf0024d8cebf6d9cdb34b378ab52afbf97",
+      "title": "Chicken Spanish Rice Recipe",
+      "score": 0.6685963869094849
+    },
+    {
+      "id": "3154520c0eb75a8a6d1d53e5e5d2b0642adc5efc38bad6025af87613173154d0",
+      "title": "Fiesta Chicken and Rice(4 Ww Points)",
+      "score": 0.6668405532836914
+    },
+    {
+      "id": "26170dc302e183a6e4ae9e290ec02fa7e6bb008b2cd447caddf2db812621ac95",
+      "title": "Chicken And Rice",
+      "score": 0.666754424571991
+    },
+    {
+      "id": "0a0b19c7e31596dcaae5182c74d0e033b12f07a01a82ab099abf82394909c649",
+      "title": "Rice with chicken and vegetables",
+      "score": 0.6649330854415894
+    },
+    {
+      "id": "07f17ee07dd4e9fc9443b3501ecb6e18a8bafa1d0d347ca91fb3773b4c74c079",
+      "title": "Chicken With Rice, and Tomatoes",
+      "score": 0.6633092761039734
+    }
+  ],
+  "q07": [
+    {
+      "id": "0d3607770dbcf64804793ee89d4dd274d6243f2049adc029e5605dd597041f12",
+      "title": "Pasta With Mushroom Garlic Sauce And Olives",
+      "score": 0.7306877374649048
+    },
+    {
+      "id": "3830c5c2099fda10786438e62d9d54beaf30878fae3da950d682ba7cff92f46d",
+      "title": "Creamy Mushroom Pasta",
+      "score": 0.7046973705291748
+    },
+    {
+      "id": "1fec120e83f46050843e864433bc988f0f1f4708e92d4a8b6c1d986933cf8dcb",
+      "title": "Creamy mushrooms pasta",
+      "score": 0.7034696340560913
+    },
+    {
+      "id": "2eac9365fc49e0bad3c3b5bb6bae5371962c6e700e351874ec02846ba3dd04a6",
+      "title": "Pasta with Cream Truffle Sauce and Fresh Mushrooms",
+      "score": 0.6956576704978943
+    },
+    {
+      "id": "204d61f5d53e29f979c7d8823ccf5f4c7d1ee0d1b23c47152a8b1f1823340eff",
+      "title": "Mushroom Cream Pasta",
+      "score": 0.682678759098053
+    },
+    {
+      "id": "084bdc5cad3df57be5f941d8353a4530765cf6cbfc776e092a03597c52f4f200",
+      "title": "Pasta With Sun-Dried Tomato And Mushroom Cream Sauce",
+      "score": 0.681260347366333
+    },
+    {
+      "id": "2af4249cb61c70f58e3a6e92a57adf1ed80ef63c3cf64a312dfd8822893f292d",
+      "title": "Mushroom-Swiss Mac & Cheese",
+      "score": 0.6779041886329651
+    },
+    {
+      "id": "21703b7750a1c8426d4dee87332ee92bd0d57c0212249ae96350c6067ba33681",
+      "title": "Pasta Al Forno With Veggies",
+      "score": 0.6778562068939209
+    },
+    {
+      "id": "2ffada13867b4aad844b5b757d4b562deafa1ce05e986d5b2fc5539e01d0a308",
+      "title": "Pasta With Sun-Dried Tomato And Mushroom Cream Sauce",
+      "score": 0.6758601069450378
+    },
+    {
+      "id": "03885c0e82713dc8db77831a2eb2bf07261bfaecb0371f38347197c7988a9002",
+      "title": "Creamy Pasta With Mushrooms",
+      "score": 0.6725145578384399
+    }
+  ],
+  "q08": [
+    {
+      "id": "3031de2e9ecb38e1fa90ef5a444cde5ee6b48389ddf08cb81a54e30daedbb3c9",
+      "title": "Garlic Potato",
+      "score": 0.7343566417694092
+    },
+    {
+      "id": "15e0d5d5ec1c52cfea357d0abac4908a7a786fac2147912f5bd0c9eeb72e8a5b",
+      "title": "Garlic Potatoes",
+      "score": 0.725399374961853
+    },
+    {
+      "id": "2b450925d66b79c36535949641949b2666748f205aada2d6e4e76d8a63316c6d",
+      "title": "Cheese And Garlic Potatoes",
+      "score": 0.7155619263648987
+    },
+    {
+      "id": "29cead29ba340884af419ad9741386ab3298c8ef67e19484964484ced0cfa914",
+      "title": "Potato And Garlic",
+      "score": 0.7147585153579712
+    },
+    {
+      "id": "2349bded21a62a6bc5c13304f5589d864b860be8f5cdc51f97b9a8b86e24c202",
+      "title": "Garlic Potatoes",
+      "score": 0.7049823999404907
+    },
+    {
+      "id": "20c4a3f2ae67d85741f7b6a21e8e15d3cfd0d0c8910cd9112c7bd6f81d779e26",
+      "title": "Potatoes With Cheese",
+      "score": 0.7003018856048584
+    },
+    {
+      "id": "07006d7a473c9a6e88e4590c6342e504988b21b73220c47e7ea69e8873f8fb62",
+      "title": "Cheese Potatoes",
+      "score": 0.6973772048950195
+    },
+    {
+      "id": "1fa5f413a01a391a88cf1b220dc1dd50f73a49b2234e20d0ab5969ab797e8fe3",
+      "title": "Garlic Cheddar Mashed Potatoes",
+      "score": 0.6937399506568909
+    },
+    {
+      "id": "10721d0d9f4e016bf0cfbc3ab372c7770710d99fe2eaced37c29caea43950072",
+      "title": "Garlicky Potatoes",
+      "score": 0.6825392842292786
+    },
+    {
+      "id": "27eebaf89628aa807e5e49396c27b7a036f132a05408b0c55567c9ede63ac6db",
+      "title": "Garlic Potatoes",
+      "score": 0.6823471188545227
+    }
+  ],
+  "q09": [
+    {
+      "id": "2af3492aa5293a5a7474e0d60fdeb6709d05ec2f2008bb780219612090d0c873",
+      "title": "skye's homemade cinnamon applesauce",
+      "score": 0.7124958038330078
+    },
+    {
+      "id": "2a7a94650dde915d0a15fde90eb33030b701fce0110cf930949e3ea61fcba71c",
+      "title": "Cooked Apples",
+      "score": 0.6852505207061768
+    },
+    {
+      "id": "0d4ebb684510da21d39637251161041110f3f59062d6d8037321a5184c561064",
+      "title": "Apple Delight",
+      "score": 0.6841846704483032
+    },
+    {
+      "id": "152635523fa457bef3298d9e14edf7e03d81a0416ab9d2f4c8748cbe29859d49",
+      "title": "Apple Cake - Karen'S",
+      "score": 0.6798274517059326
+    },
+    {
+      "id": "0fd0cd82b5b56959da755122cf8ae1a5fba4b3cabfb1ec11563072f4a2fad8f1",
+      "title": "Delicious Autumn Homemade Apple Sauce",
+      "score": 0.6771975755691528
+    },
+    {
+      "id": "1b2486cc9009970622b44aaca4ec14a4e72303fdedc36f781efbc485087dd192",
+      "title": "Cinnamon Baked Apples",
+      "score": 0.6746037006378174
+    },
+    {
+      "id": "1d2e21387377e7ce5f09fb5b8784b65f4a8c64181adcc2cd5b05d2b3c398f967",
+      "title": "Apple cinnamon snack",
+      "score": 0.674534797668457
+    },
+    {
+      "id": "0865747bf26beda36db8b7531a1b774a09c0662c301f22bb8b9fe85807f1cf3e",
+      "title": "Apple Cake",
+      "score": 0.6742520332336426
+    },
+    {
+      "id": "2d85d16216c50043fc5dbfd09eac08860cffa766687fad9c6dc8feac6f642a95",
+      "title": "Apple Dessert",
+      "score": 0.673822820186615
+    },
+    {
+      "id": "38d182b5e4e3f4cebb8145fbc3cf2c94076b2513ad81bd698b58e90fffa90125",
+      "title": "Cinnamon Apple Salad",
+      "score": 0.6737744212150574
+    }
+  ],
+  "q10": [
+    {
+      "id": "0223557ae937b11d42e857d5700d3034d2b5aa2ef0aa6451ffcbd5234b10afe9",
+      "title": "Avocado Egg Salad",
+      "score": 0.7705546617507935
+    },
+    {
+      "id": "0a73fe16810aedd6b93984b2e69ad76e3599f760505655d12b4f816a2df22839",
+      "title": "Egg Salad With Avocado",
+      "score": 0.7571923732757568
+    },
+    {
+      "id": "19629ccd183ec8f4f6915e66cb6b082d966c8b598bc0715f7053248f8d17871d",
+      "title": "Light Avocado Egg Salad",
+      "score": 0.7521131634712219
+    },
+    {
+      "id": "0a165d87d44a13d4c92853796e4b1014be8e04e6f54326f1176e9023d3f43160",
+      "title": "Avocado Egg Salad",
+      "score": 0.7495238184928894
+    },
+    {
+      "id": "28203c321d3f24ec8f546c7725d1a75153ee0d03d78bfd0ebdeefeff65d6cfd3",
+      "title": "Lighter Avocado Egg Salad",
+      "score": 0.7427691221237183
+    },
+    {
+      "id": "1c4ffb1b1bdedc327b33a3907df7d5925e8037722cf7cdfd79491b780c700cb8",
+      "title": "Creamy Avocado Egg Salad",
+      "score": 0.7378919124603271
+    },
+    {
+      "id": "1640f66018455d30558f65549024e9d777c9699c613f2e0ffddc026693cee4d2",
+      "title": "Avocado And Egg Salad",
+      "score": 0.7377582788467407
+    },
+    {
+      "id": "18b84313e663b299b49bb195536d1bccac86bd2b520f1a806e68e3068a531aa9",
+      "title": "Avocado And Egg Salad",
+      "score": 0.7195263504981995
+    },
+    {
+      "id": "30b32e750dbef8a028c6bf78d993fc29e6c079d8798792dc154700650dc6e88f",
+      "title": "Avocado Salad",
+      "score": 0.7147446274757385
+    },
+    {
+      "id": "1444dcd52c4775ee4d1599041fd2934aed0b8164c51206edf1be3bbe05c8d7cb",
+      "title": "Avocado Dressing for B-L-T Salad T-R-L",
+      "score": 0.7123419046401978
+    }
+  ],
+  "q11": [
+    {
+      "id": "0f9b3c6fcbf8123208028101993df514fc8bfcd762384c8f175c96a72ad216ac",
+      "title": "BAKER'S GERMAN'S Chocolate, Caramel & Coconut Bars",
+      "score": 0.635790228843689
+    },
+    {
+      "id": "18240af3a771e12a82e1775cef5ffc46db4b0238ed15967603337e1a7102f6e2",
+      "title": "Flourless Chocolate Cake",
+      "score": 0.6277337074279785
+    },
+    {
+      "id": "30125f26d93cac6712f56c986588883eb3b8577c038782fd95d2643cae9cd6b9",
+      "title": "Chocolate Cherry Cake",
+      "score": 0.6269264221191406
+    },
+    {
+      "id": "04f4dede0ee43440a18bede236572edc6f341560371bb4281d2644fd48ea6129",
+      "title": "Chocolate Dessert",
+      "score": 0.6210260391235352
+    },
+    {
+      "id": "23752dce3cf0b4f6b38e5f339e41e2135e70597258750866e1d2aae2c5d72dbf",
+      "title": "No-Bake Chocolate Cookies",
+      "score": 0.6199429631233215
+    },
+    {
+      "id": "1c46cb8649379d6a5e2d9580db1e4a8e3b55020cef2a3b8417808513e2f1710f",
+      "title": "Flourless Chocolate Cake",
+      "score": 0.6138278245925903
+    },
+    {
+      "id": "097cbc4f1cca3fb6942d32f779bd3e5e55524d611fc23f227befb5f19deb7c0a",
+      "title": "Moist Chocolate Cake",
+      "score": 0.6125659942626953
+    },
+    {
+      "id": "17542770147528825692615f51d2f77bf6e49fb7fab0d0cf4c275fe1c0d90329",
+      "title": "Chocolate No-Bake Cookies",
+      "score": 0.6110121011734009
+    },
+    {
+      "id": "2b09883166889af352b8d94b6a9a6ae10f79ec3b8ac8f684c13f5fce438194d7",
+      "title": "One Bowl Chocolate Cake",
+      "score": 0.6109172105789185
+    },
+    {
+      "id": "38d59465eba0361c3af2155c41bbf7dc463f6e78a0a7450e3cb2d6c21fe0e96a",
+      "title": "Two Ingredient Chocolate Cake !!!",
+      "score": 0.609011173248291
+    }
+  ],
+  "q12": [
+    {
+      "id": "07b6b9b43e0a3ac59205696f53e4a9e6b9d05ce8020c6c8facd5125399bc082e",
+      "title": "Grilled Chicken With Savory Summer Vegetables",
+      "score": 0.7505501508712769
+    },
+    {
+      "id": "381ed50d06f0562db9b858141ccf3abda28372168cee0840b357f0dd34d344a7",
+      "title": "Grilled Chicken With Vegetables(Servings:  4)",
+      "score": 0.7192187309265137
+    },
+    {
+      "id": "0ca1cb69b3e48d3e5909ac886de83ac143303a8f82d6305c80eb151375c6d05b",
+      "title": "Outdoor Grilled Chicken",
+      "score": 0.7131752371788025
+    },
+    {
+      "id": "17667c12255431b29c315a4aab23100d2e83ec20b7f0770fed9e34e60a540a56",
+      "title": "One Pan Dinner",
+      "score": 0.700943648815155
+    },
+    {
+      "id": "07dfa51c53b6eec216219a95fadbaad390d035ca2f5d9b6e90b9a1002e6ef7e9",
+      "title": "Herb Grilled Chicken Recipe",
+      "score": 0.7009390592575073
+    },
+    {
+      "id": "30c6a0b94098f8e8d8e5d5d5168625eca509ae5da4ca217660e8f8f2c31d0485",
+      "title": "Grilled Chicken And Fresh Vegetables",
+      "score": 0.6978897452354431
+    },
+    {
+      "id": "14ddae0a57c3fee3e8903497f2d79d5d97c61652dc3a7e7324c99da404124d1f",
+      "title": "Grilled Chicken With Herbs And Lemon",
+      "score": 0.6967594623565674
+    },
+    {
+      "id": "215a82b93f48822d9c528fd93fdedc6444986984e56930d6c0d51a23c62b70bd",
+      "title": "Grilled Asian Chicken With Bok Choy, Shiitake Mushrooms, And Radishes",
+      "score": 0.6955052614212036
+    },
+    {
+      "id": "3768d469e4bd3e6aedf9d32d73160d90a9f329885aed6b341b83d13821394664",
+      "title": "Grilled Chicken Salad",
+      "score": 0.690771758556366
+    },
+    {
+      "id": "2de3a1387029da171646453d364e77d6b335f8a847c5e6941cb2129a9fcf5ccf",
+      "title": "Grilled Vegetables",
+      "score": 0.6843756437301636
+    }
+  ],
+  "q13": [
+    {
+      "id": "2cd92435ff7e9c3a4cb8a10eed26f338f094d148ea96e4c0928fa138c169ff95",
+      "title": "Slow Cooked Beef Stew",
+      "score": 0.7892184257507324
+    },
+    {
+      "id": "0209f35b3bb222e51ca9fc9bc60c816c91a717ad8d3dc8e273112531bf72e232",
+      "title": "Slow Cook Beef Stew Recipe",
+      "score": 0.7823902368545532
+    },
+    {
+      "id": "056427b551d1fd4f549dc4bc16d2b72e9f2af4107cb52f6d867c0e969aac9650",
+      "title": "Best Ever Beef Stew",
+      "score": 0.7530674934387207
+    },
+    {
+      "id": "1b9269343c4aee3e778d68dec5978a371245edabbf1eec5504a5ec67192a3f98",
+      "title": "Slow Cooker What's Cooking Beef Stew",
+      "score": 0.7411527037620544
+    },
+    {
+      "id": "0b2d52d5352458b9ae7fd182ff146dc5153ba57f2ec65dc6b5bd9a8a42586d4c",
+      "title": "Best Of All: Slow Cooker Beef Stew",
+      "score": 0.7365354299545288
+    },
+    {
+      "id": "2807f55613f0b39cc27c3b5f9872d5427c94f5ee2c3e8980a665c11dd89eaa62",
+      "title": "Easy And Elegant Beef Stew",
+      "score": 0.734965443611145
+    },
+    {
+      "id": "10272d8959819e575de6dad51e2874cced5b52a52a2385d056b2709bc2800703",
+      "title": "Slow Cook Beef Stew",
+      "score": 0.7326760292053223
+    },
+    {
+      "id": "08041b401d7438aa69a91aabd7d0c8fd761198387e3b80545ef86828fcc8aa8f",
+      "title": "Old-Fashioned Beef Stew",
+      "score": 0.731815755367279
+    },
+    {
+      "id": "3258fef552ec9758f5495a1c1b7bacf8fdd9eef3da62aae2aa91aed7990f20aa",
+      "title": "Five Hour Beef Stew",
+      "score": 0.7285155057907104
+    },
+    {
+      "id": "2a0aea1b311962db6fe84b285b8c55e744cdb5294abb6c8730e7e50ca0e4826b",
+      "title": "Easy Beef Stew For The Slow Cooker",
+      "score": 0.7276490330696106
+    }
+  ],
+  "q14": [
+    {
+      "id": "123a24646a1f6edaa021e8afe4010dd2435fde7ead7479ee12a47853c8c77ccf",
+      "title": "Steamed Fish",
+      "score": 0.6808795928955078
+    },
+    {
+      "id": "24a79d6193be27d6793dc1f89941f365cd4419fa7fef343efc065690b38f7ce4",
+      "title": "Steamed Fish",
+      "score": 0.6730142831802368
+    },
+    {
+      "id": "35111403a3051b6588ca32e6794322672edee91a5038d90dbd3b132b66df7eba",
+      "title": "Steamed Fish",
+      "score": 0.6622357368469238
+    },
+    {
+      "id": "011b5095c35b1a3b9d42ee3c983d5632b49ebee459d72f119ffeb07b39d44a89",
+      "title": "Steamed Fish With Lime And Chile",
+      "score": 0.655917763710022
+    },
+    {
+      "id": "20e152a9a26a4397990124d6d1da0f067b0f649e8f3b132e23d1c9fed7a1046a",
+      "title": "Asian Steamed Fish",
+      "score": 0.6539695262908936
+    },
+    {
+      "id": "02296d85015a11f45c99e73301b8349faf5ceb04979373fade4989908b1cd869",
+      "title": "Baked Herbed Fish",
+      "score": 0.6514585614204407
+    },
+    {
+      "id": "2a779e38193b67c382a073e7001ea4abfc54f21d93af41b3a00bcb5b109e2db5",
+      "title": "Herb & Garlic Fish",
+      "score": 0.6469579935073853
+    },
+    {
+      "id": "1e61de8f79e169f39a660142deea3087fa7044ec1a3a02677669449122dc429f",
+      "title": "Steamed Ginger Fish & Vegetables",
+      "score": 0.6424009799957275
+    },
+    {
+      "id": "0ebf235e131764e9320cc8b73e7b08bc92feef4a69a12d7b8fbceb2de4943608",
+      "title": "Steamed Fish With Ginger",
+      "score": 0.6413183212280273
+    },
+    {
+      "id": "1683b5c5f2c20f0f41dc9195a720df1e6ef3def84aa498ba485f3e2f3894eaac",
+      "title": "Fish Stew with Herbs",
+      "score": 0.6408681869506836
+    }
+  ],
+  "q15": [
+    {
+      "id": "2cd19a5dab2fc535524ff85c9e94f8e87fb0b6e410cb30be1cded21aa9c08b26",
+      "title": "Potato Deluxe",
+      "score": 0.5794925689697266
+    },
+    {
+      "id": "05e4710762cd9728a169b18aa7516e664246a4d6b656e8f3079f0a44f2a6b479",
+      "title": "Deep Fried Potato Salad",
+      "score": 0.5788501501083374
+    },
+    {
+      "id": "0e58d99c790f0aa3b72af007c8b29fe451089d9eb6918d6022f5cd988eb1fde1",
+      "title": "Homestyle Potato Chips",
+      "score": 0.5740796327590942
+    },
+    {
+      "id": "104995a745d8849673c32c431cb8ef4bfc6edf3dd8d3a495a1b1069cecfaa025",
+      "title": "Batter For Deep Frying",
+      "score": 0.5740790367126465
+    },
+    {
+      "id": "14eccb4c19bb62d785a4eaedeb57794175678e33bf2d9de09d1a326e12d81d16",
+      "title": "French Fried Potato Balls",
+      "score": 0.5678595304489136
+    },
+    {
+      "id": "32f660e589f48a2d1788c2d272abe75e55365d50e54f2c7a8968fc8c2c15b5c4",
+      "title": "Potato Peel Snacks",
+      "score": 0.5589789152145386
+    },
+    {
+      "id": "0393d1313f6a4e447ad59f823d0ea08730a5f0d60ae02df3bf3ab98c0a23a9d5",
+      "title": "Packed Potatoes",
+      "score": 0.5582809448242188
+    },
+    {
+      "id": "1e82b1a9a7aebc6926715b2f84edfc3b95a5eb0898bd05e1be7b708d5b830a3b",
+      "title": "Hearty Fried Potatoes",
+      "score": 0.5581138134002686
+    },
+    {
+      "id": "283968359f7e23f3ee5e42bd2958c16316474658f7a2fe4c081ff7c7213b43d5",
+      "title": "French Fried Potato Puffs",
+      "score": 0.5568429231643677
+    },
+    {
+      "id": "16799541120cff78454e179df1021db16cce66f2fb8ccaa2c146be78f3a92ce5",
+      "title": "Fresh Fried Potatoes",
+      "score": 0.55592942237854
+    }
+  ],
+  "q16": [
+    {
+      "id": "0eae2c43f3c4ee941f0fe808dbd421a53e0f14f21e7a90109f14f3d37e7d9390",
+      "title": "One Pot Dinner (Slow Cooker)",
+      "score": 0.6817563772201538
+    },
+    {
+      "id": "17d0bd23b2e7115566814730e828aca02a9923251998053146f018c708834536",
+      "title": "Turkey Dinner In The Slow Cooker",
+      "score": 0.677888035774231
+    },
+    {
+      "id": "0bf95d48960f48dd02137e301bf8f5a0923b6f988968950a16cd0bdaf6bdbd20",
+      "title": "Slow Cooker Company Casserole",
+      "score": 0.6734276413917542
+    },
+    {
+      "id": "21ec7d6b5c3412d32cf6de4b5e0eb14e7b6d25a20b753f9a6830a709ffd9e8c5",
+      "title": "Slow Cooker Beef Stew",
+      "score": 0.6616063117980957
+    },
+    {
+      "id": "1985345adf70ee4f20933794aafd77d2d1cfdd617fba499741b89db0bb5eea27",
+      "title": "Slow Cook Beef",
+      "score": 0.6609660387039185
+    },
+    {
+      "id": "07a35cbf073899e0b27822b6a45ecba73e138a778327d6a8ac241d4c98b519b8",
+      "title": "Slow Cooker Chicken, Broccoli, Rice Casserole",
+      "score": 0.6590074300765991
+    },
+    {
+      "id": "1953520ecfc8b2c1456b5bf6c98fc429a64cef7872ae2d7bd6c7650e4403c3f9",
+      "title": "Slow Cooker Chicken and Dressing",
+      "score": 0.656428337097168
+    },
+    {
+      "id": "1a4b0b07f12cf03db363c4c2f7c7aed528ca9f7f9d4d1dde73e80b98fa3a1eee",
+      "title": "Easy Slow Cooker Chicken Dinner",
+      "score": 0.6556647419929504
+    },
+    {
+      "id": "209005d0ac95312130d43de63c4c3296494ac852ec9f72364d018d29038658f0",
+      "title": "Slow Cooker Easy and Delicious Chicken",
+      "score": 0.6542165875434875
+    },
+    {
+      "id": "0ff486d33417e52b93a43b4e3708803808de1b987d5b671d44855efb19b3a41d",
+      "title": "Slow Cooker Chicken Cacciatore",
+      "score": 0.6476688385009766
+    }
+  ],
+  "q17": [
+    {
+      "id": "37b09a46f586bc35edcb46a1c2afde0fc31b20ec08bf3d0360b08480fbfa1d30",
+      "title": "Microwave chocolate cake Recipe",
+      "score": 0.7447502613067627
+    },
+    {
+      "id": "0bdfed87754bb2f4cbd90ee44f5ce5eaaff076242d6c3fd1fbab2f6b59a03fac",
+      "title": "Microwave Self-Icing Chocolate Cake",
+      "score": 0.7393286228179932
+    },
+    {
+      "id": "0d7f0e69cc09f4c5e083a975ccb94582a1fd7eaa93163da2a62afdc058ead8d5",
+      "title": "Microwave Chocolate Pound Cake",
+      "score": 0.7381001710891724
+    },
+    {
+      "id": "259ab0116155f90f8e6fbb324cc3027df7ee3e04eaadd62925ed09d9e0265b9f",
+      "title": "Microwave Chocolate Cake",
+      "score": 0.7363276481628418
+    },
+    {
+      "id": "18f54bc90bcb50b9f3e9bfea592a67321afced28c843d95bc087bc46503e495d",
+      "title": "Microwave Mystery Chocolate Cake",
+      "score": 0.7356541752815247
+    },
+    {
+      "id": "362e99278c2b0980a5ba12026a3bfe729b135612431028a2069a11b2b8aa2286",
+      "title": "Microwave Chocolate Cake(About 8 Servings)",
+      "score": 0.7292837500572205
+    },
+    {
+      "id": "30f79d97909ff930371aff9a49ded60e529bafadfa2367cceba2a36f8b2d1dc2",
+      "title": "Microwave Chocolate Cake",
+      "score": 0.7278003692626953
+    },
+    {
+      "id": "2413237eadf45aada8ce2906e81808c6027cad619f125f8b71d7f96c80ca3583",
+      "title": "Microwave Cake",
+      "score": 0.724571943283081
+    },
+    {
+      "id": "02c9669bd105f37d49e07deb3c61e8e7d523a5578987369184be3aa42b4cd97e",
+      "title": "Easy Chocolate Cake(Microwave)",
+      "score": 0.720706582069397
+    },
+    {
+      "id": "2466273b2f61a2621fa3d96e916abf82d539862b6bbac8b94fec2e74e4c6850c",
+      "title": "Single Serving Microwave Cake",
+      "score": 0.713665783405304
+    }
+  ],
+  "q18": [
+    {
+      "id": "3066c73ac9195aad741cace0cf27d589d430de9d3e5995db339044be45c3dda4",
+      "title": "Skillet Breakfast",
+      "score": 0.6622120141983032
+    },
+    {
+      "id": "0285f7e0af48f658382cc4dd4eef8a3ed6a1390f8dfd831097148097cfd1225a",
+      "title": "Skillet Breakfast Hash",
+      "score": 0.6552797555923462
+    },
+    {
+      "id": "010bfffd303a3b9c96b898f22fb557f89bc83493626cca478c6b806bd33f619d",
+      "title": "One Skillet Breakfast",
+      "score": 0.64827561378479
+    },
+    {
+      "id": "19b94d968964563c4035e352aef54c387e123707a5c4fe66344a9a12ff998092",
+      "title": "Morning Skillet (Low-GI)",
+      "score": 0.6468950510025024
+    },
+    {
+      "id": "1e1b766b6fcd814aa5621b42de2066551d1529c8406faf6f8ed1fd2094c19b4b",
+      "title": "Skillet Dinner",
+      "score": 0.6329818964004517
+    },
+    {
+      "id": "02bb5041eff03ea49bb1bac6c08ee79a1932ed55fec28a48233b6fef221d3d5c",
+      "title": "One Pan Breakfast",
+      "score": 0.6287770867347717
+    },
+    {
+      "id": "0c0184e514c5292732a119140e2c30014fc47e3286c2ad106d8193f41e80e9da",
+      "title": "English Breakfast In The Pan",
+      "score": 0.622077226638794
+    },
+    {
+      "id": "0fb92021fe265b4dbea3f58ff82fc45a50b8a417964dba67b531e0453615595d",
+      "title": "Yummy Breakfast Skillet  -  Food Network How Many Eggs?",
+      "score": 0.6201462149620056
+    },
+    {
+      "id": "09394a223f6a37d59678c6d439835c7180f81678b52e79e4e0b1c08613abe791",
+      "title": "Skillet Salad",
+      "score": 0.6160085201263428
+    },
+    {
+      "id": "087b78856e948647b583c79553baf8b25d75bcf33b01516dc69d0694c53cbcc0",
+      "title": "Breakfast Casserole Recipe",
+      "score": 0.6140456795692444
+    }
+  ],
+  "q19": [
+    {
+      "id": "32caee5f77d49b7c30e2710c0a1fd8ae6d9adbbfb6436db75118d53337e79ea4",
+      "title": "Everybody's Favorite Fruit Smoothie",
+      "score": 0.7780991792678833
+    },
+    {
+      "id": "193f9143b7f680dc10b275e366cfefb7830c53652fdd6f5850810cd59588a75d",
+      "title": "Fruit Smoothie",
+      "score": 0.7641531229019165
+    },
+    {
+      "id": "2d2a4afe2f55f28364662c767f841e75e6a1de536442b3d98756aba924a9da86",
+      "title": "Fruit Smoothie",
+      "score": 0.7637457847595215
+    },
+    {
+      "id": "1042fc0dde86c61b64381c696721bf13af6a57ed9b686216953ff398aa205adf",
+      "title": "Healthy Fruit Smoothies",
+      "score": 0.7433511018753052
+    },
+    {
+      "id": "323fe880d5e41ca77401eca5b65922843bbfbea6a6e375dfc3cdf2718f6d1d47",
+      "title": "Fruit Smoothie",
+      "score": 0.7409951090812683
+    },
+    {
+      "id": "1642391502cb33bfce59207154437787d469c244a8f6051d8180d38a1b2afa79",
+      "title": "Mixed Fruit Smoothies",
+      "score": 0.7367953062057495
+    },
+    {
+      "id": "1b61a4e05a74efb60f7dc9846c957007bcfd81ebc3b91eb43c43fc51f11400c4",
+      "title": "Fruity Smoothies",
+      "score": 0.7331637144088745
+    },
+    {
+      "id": "01ae133626db6683ef388cb3f9d28fbf2336f33aadaaa70f68e150d5f75f5e5a",
+      "title": "Mixed Fruit Smoothie",
+      "score": 0.7310656905174255
+    },
+    {
+      "id": "0f8507f39a3f1824d5e9c30dd2d1c461ccede18760837dbc9e806636a6f5346e",
+      "title": "Elegant Smoothie",
+      "score": 0.7309373617172241
+    },
+    {
+      "id": "0ff112248c08570c7727126c56fa1963bfee850626752ac99de8cb36caae63dd",
+      "title": "Fruit Smoothies",
+      "score": 0.7293211817741394
+    }
+  ],
+  "q20": [
+    {
+      "id": "297634794f106d1302950f944406635a5126ca280ba37f52027503b94164957d",
+      "title": "Basic Bread Machine Bread (A B M)",
+      "score": 0.6990898847579956
+    },
+    {
+      "id": "108bcf2b1817b57b748c353b768d4af02d609eec6540867cffd0562e0df6337d",
+      "title": "100% Whole Wheat Bread (Bread Machine)",
+      "score": 0.6968898773193359
+    },
+    {
+      "id": "35ff0980b662f7782c1d95632f442bc848b491cd0dc74dbea2dcaf02033e39c6",
+      "title": "White Bread (Bread Machine Recipe)",
+      "score": 0.6960610151290894
+    },
+    {
+      "id": "1d3a3e36908892184df82bac30065c40619baf74ad1cadbd61fa9bc2d3ac207e",
+      "title": "Wheat Sandwich Bread For The Bread Machine",
+      "score": 0.6937456130981445
+    },
+    {
+      "id": "0d2aadee3114cc6c345fd66ff3a60614a70e47d87f705b1d91cffa5dd038c76e",
+      "title": "Basic Loaf for Bread Machine (Abm)",
+      "score": 0.6847344636917114
+    },
+    {
+      "id": "0fbda7fa03fb0b9be0c81ab6ea70782a0d0a1eb4d8a569b0524d35fa3abb0a9b",
+      "title": "Bread Machine Dinner Rolls",
+      "score": 0.6779183149337769
+    },
+    {
+      "id": "038d7488c17615454463d9ea1844c0b5f6d068abf1390db8e240aeddfb2b9979",
+      "title": "Homemade Bread",
+      "score": 0.6772457361221313
+    },
+    {
+      "id": "07a8b128cec9ef810a82173ea10f1dfc58b35805b4705da676d950d02f620fce",
+      "title": "Loaf Of Bread",
+      "score": 0.6751487255096436
+    },
+    {
+      "id": "38da0c09bb59a2f7fddbef672c57f23775abe83dd0c3d9b08e02d2eb8a98e768",
+      "title": "Easy Bread(Bread Machine)",
+      "score": 0.6749746799468994
+    },
+    {
+      "id": "161f4158f452eee7a5974dbbfb9b87d759a5bdfba54d01079d27d5ca208f7f3e",
+      "title": "One Loaf Bread",
+      "score": 0.6747934818267822
+    }
+  ],
+  "q21": [
+    {
+      "id": "04602b917e093dc1916c66ed23784b873be97a3df8d688ec1106da28f6af3b0e",
+      "title": "Vegetable Soup",
+      "score": 0.5023407340049744
+    },
+    {
+      "id": "2efb513828fffc5781bd8840ddf2ea2f18c0c82028565f432b39cad4599a3206",
+      "title": "Winter Soup",
+      "score": 0.48316922783851624
+    },
+    {
+      "id": "290c6b8011e6e643494b9b1215263d9243bc0c95e171f09c407ecd614c4e2f47",
+      "title": "Spicy, What's in the Pantry? Dinner",
+      "score": 0.4804636836051941
+    },
+    {
+      "id": "0185470cb6a4d0ebec25f19207cff71e78b98ec4dc5844b6471bffb2752f2a0f",
+      "title": "Winter Soup (Gluten Free)",
+      "score": 0.4760727882385254
+    },
+    {
+      "id": "281cbddbb51c5c9214fb5bc6ce0a33409176eef6276cf99bdb2432936ff3bac0",
+      "title": "Savory Comforting Upma With Mixed Vegetables And Lentils",
+      "score": 0.4747059643268585
+    },
+    {
+      "id": "2c369dd60677141438aaab91a12970adc97b9f338aad9816ec2d3312c6c96248",
+      "title": "My \"SSS\" Menu. A New Years Resolution Dinner ... Easy Potato SOUP, Great Grilled Cheese SANDWICH and a Simple Romaine with a Oil less SALAD Recipe kchurchill5",
+      "score": 0.47240811586380005
+    },
+    {
+      "id": "3905fbf6bd12ef149be149bdeeeb4fef79aecdc7878e4b2c643718c478919df5",
+      "title": "Cold Soups - Summer Favorites",
+      "score": 0.46947377920150757
+    },
+    {
+      "id": "29ec3ab930ae2ca59da2326a8ec7176f9615cb4e538053f21061b4a17c0497c7",
+      "title": "Marianne's Winter Soup",
+      "score": 0.4622018337249756
+    },
+    {
+      "id": "1ff04b8331378f189992dc587f547e0f5166a62c8a4c2968ba7fa280bd50e1dc",
+      "title": "Time Saver Corn Meal Dressing(For 10 To 12 Pound Turkey)",
+      "score": 0.4620053470134735
+    },
+    {
+      "id": "15216aa9a0ba51a7029e8f42f6091a68f96a66c05855c4b0b519febd4617c07b",
+      "title": "The Soup Formula, Aka Holiday Leftover Soup!",
+      "score": 0.46041327714920044
+    }
+  ],
+  "q22": [
+    {
+      "id": "05ed9f59ac53f957c0057a1713c383f30986276c17f4fa7e002ce3286e97d22d",
+      "title": "Summer'S Sweet Heat Salad",
+      "score": 0.5526467561721802
+    },
+    {
+      "id": "12898c7c85676a4d695b7d8734eee91fe2c808de409f7df04556bcbb5734f86e",
+      "title": "Fresh summer salad",
+      "score": 0.5461156368255615
+    },
+    {
+      "id": "08ad1a1828ac179938397c44044250634b4e2bcd3889e05160e89b57e283d9cd",
+      "title": "Summertime Fresh Fruit Salad",
+      "score": 0.5454235076904297
+    },
+    {
+      "id": "0d1bef68607dd56c615e1af57583ab4caebd5287ac6f3889a302897e4b3b9913",
+      "title": "Cool Summer Salad",
+      "score": 0.5443695187568665
+    },
+    {
+      "id": "2bda20fad855fdc86252c40d3816907d326fde1f8e491d008a0307171adfd3ea",
+      "title": "Easy Salad For A Hot Summer Day Recipe",
+      "score": 0.5375677347183228
+    },
+    {
+      "id": "3905fbf6bd12ef149be149bdeeeb4fef79aecdc7878e4b2c643718c478919df5",
+      "title": "Cold Soups - Summer Favorites",
+      "score": 0.5359640717506409
+    },
+    {
+      "id": "28e4f8037f619a6e140aa3bc09429ede92d4ad214f3d13ca098bb021d9686623",
+      "title": "Summer Salad",
+      "score": 0.5352281332015991
+    },
+    {
+      "id": "0e7c807bf72af0048b37ba9033b324f33d58e3ada1826583641ed39387e8330c",
+      "title": "Cool & Tasty Summer Salad",
+      "score": 0.532357931137085
+    },
+    {
+      "id": "192b93b334be851aef2894533f57e084b1001892236bf5d232ad66d231e0fca7",
+      "title": "Nathan's Favorite Summertime Salad",
+      "score": 0.5266323089599609
+    },
+    {
+      "id": "24d07d381ae810c95664db00d493fe448b7b947104a9ea9199314188ea65b47d",
+      "title": "Summer Salad",
+      "score": 0.5265347957611084
+    }
+  ],
+  "q23": [
+    {
+      "id": "0489f544be0ca99ffb7e87cf2b6bb0d0727ff6ef2a9c9c2922582806d404c576",
+      "title": "Good Party Cake",
+      "score": 0.6252829432487488
+    },
+    {
+      "id": "32903912d265fd2e9e538b755701439c351b84f152b8a0949e01c68b3da4f44e",
+      "title": "Favorite \"Party Cake\" Recipe",
+      "score": 0.6179161071777344
+    },
+    {
+      "id": "255174be4bec411a900ceb6a65d5bffedbb5d770a1a023919c7b96ef119bc411",
+      "title": "Party Surprise",
+      "score": 0.6030690670013428
+    },
+    {
+      "id": "2b8a4e972afbbad066972ce7b29c665ece6b3fb3cdf8b3dbf73a60c5c226f06d",
+      "title": "Good Rich Party Dessert Recipe",
+      "score": 0.6030586957931519
+    },
+    {
+      "id": "23a880f15a8b409f4126911cc2bc2720c39cd5f436d29bb20c160c00f6cc3cf5",
+      "title": "Our Surprise Dessert",
+      "score": 0.5995078086853027
+    },
+    {
+      "id": "3345df3454dbc4d49df7cc016da615f7990ae3bd0f3c4728a0820cb94b3a86c7",
+      "title": "Quick Party Dessert",
+      "score": 0.5969589352607727
+    },
+    {
+      "id": "25bb681364c99c0294dbdaba781a717e7260a1a516d1643f624822e79faae059",
+      "title": "Quick Dessert",
+      "score": 0.5944268107414246
+    },
+    {
+      "id": "125cebc102efde49427b1fdbaf83adc823c20fa4ca4cdb1bee30a630eab3accc",
+      "title": "Elegant Party Cake",
+      "score": 0.5833327174186707
+    },
+    {
+      "id": "02436b7e624e27d465932e3324a4ed2c5e7cec01d7aeebce8950c627f30c33c6",
+      "title": "Good And Easy Fruit Dessert Recipe",
+      "score": 0.5787267088890076
+    },
+    {
+      "id": "2424005b592ca898216f7e0ba674eac4c830e74a38245f9642da25d7b94cb8fd",
+      "title": "Pink And White Dessert Recipe",
+      "score": 0.5749208331108093
+    }
+  ],
+  "q24": [
+    {
+      "id": "21cbb0ee437c52695cadc720d6fa7a55a4e9c0ff139b24e8353f94387d114033",
+      "title": "Heart Healthy Breakfast",
+      "score": 0.4860838055610657
+    },
+    {
+      "id": "25a76a63a35b7b1dc465a538a813281edd65ed9217b65ac29938084777f16aa9",
+      "title": "Hearty Breakfast",
+      "score": 0.4850081503391266
+    },
+    {
+      "id": "0bbdbd3e355e9ebb68e2c68a88fd501b22b1fbdafb41378567618e452f4344a4",
+      "title": "Sunday Breakfast",
+      "score": 0.483696311712265
+    },
+    {
+      "id": "28165cf36d550eb54314def50e80dd1be0ac88be449d520ca82cecd031768252",
+      "title": "Hearty Lunch Soup",
+      "score": 0.4832165539264679
+    },
+    {
+      "id": "3693dccb0eae4a3fd5dd639db96c67dcd962599ed9ec8f7a9efbdcdf9b995111",
+      "title": "Hearty German Farmer'S Breakfast (Bauernfruhstuck)",
+      "score": 0.4801962077617645
+    },
+    {
+      "id": "30f84cc4bc133aedfbfe983ef9ee2950d6ab06b1c36b785e5cc6c5730acfcb07",
+      "title": "Rainy Day Breakfast For Dinner - easy!",
+      "score": 0.477085143327713
+    },
+    {
+      "id": "2025519b937440352167678c646d81031eecc0ec904f2927015b2d2343010119",
+      "title": "Heavenly Breakfast",
+      "score": 0.4764668941497803
+    },
+    {
+      "id": "188c4e256a25b103f54bf32e07f520c4606cbab74127e8347261dc3cf127d66f",
+      "title": "Hearty Breakfast Sandwiches Recipe",
+      "score": 0.4740235507488251
+    },
+    {
+      "id": "057410e51d8b2872614834b0fc34ea2b57b6484d4fdd25004485b48caabb589e",
+      "title": "Breakfast Hit(For Those Who Don'T Like Breakfast)",
+      "score": 0.47318243980407715
+    },
+    {
+      "id": "0d1e96570e667fab5f0c43ecfc304757aeda3a1a6744983b0a3a990ec173a441",
+      "title": "Good Morning Raspberry Smoothie",
+      "score": 0.47067171335220337
+    }
+  ],
+  "q25": [
+    {
+      "id": "17f9cfe1af74903145c546aa83a515a68905b414be1850bd7e089a3b57d19bb5",
+      "title": "Aunt Sally'S All In One Dinner",
+      "score": 0.5617711544036865
+    },
+    {
+      "id": "116278cbb9c94cd4b2fdf6ca5be1437c28ff548be8af0757bc5f326e0d9eae3c",
+      "title": "Recipe For A Happy Family",
+      "score": 0.5562172532081604
+    },
+    {
+      "id": "03a083033b820d04db0072defbc05fdf5f0d123a935abde2c2d0e2ec3092b775",
+      "title": "(Sister) Martha'S Turkey Or Chicken Delight(She Brought This To A Family Reunion And Everyone Went For It.)",
+      "score": 0.5514026284217834
+    },
+    {
+      "id": "34f6d64cb266533a84fcccf8e263fbecfa5c4af6dc75cd8b7248c1d79ada3e3c",
+      "title": "Dad'S Special Casserole",
+      "score": 0.5347133278846741
+    },
+    {
+      "id": "0f817c18669481598a61cdea4339cc714efacf1743252aec46757546378bebdf",
+      "title": "Busy-Day Dinner",
+      "score": 0.5178523063659668
+    },
+    {
+      "id": "1555c73ec93ca21312c6875ed327fb9fd723ae823333a7d429c9b89ac5924f4c",
+      "title": "All American Supper",
+      "score": 0.5176390409469604
+    },
+    {
+      "id": "2fd2df190de0a60ed0bc1ffe4e4b17f8b97b6c8819261d06735f8cbd52134bcb",
+      "title": "Washday Dinner",
+      "score": 0.5151355266571045
+    },
+    {
+      "id": "21879b58152dea96ae75b1c40310b1c1cbf25ae9a6673f6a236f785f3c7d71b6",
+      "title": "Family Favorite Casserole",
+      "score": 0.5123924612998962
+    },
+    {
+      "id": "15bb986d9683b7844f52a34a02383c81a7958ea03f2a4fd24f076be9ab02c8b9",
+      "title": "Party Fiesta(Recipe For Round Platter)",
+      "score": 0.5122405290603638
+    },
+    {
+      "id": "0cdcc0ca15d83606492685e505f1680c498a7e20a7e2bed191e87de8113f552a",
+      "title": "Aunt Cille'S Baked Chicken Salad",
+      "score": 0.5116651058197021
+    }
+  ],
+  "q26": [
+    {
+      "id": "104ffc80391bc770c930f7d55bdcaf3f58435b81e831fefce346290439cc8b9b",
+      "title": "Eggless Chocolate Cake Recipe",
+      "score": 0.6888927221298218
+    },
+    {
+      "id": "38d59465eba0361c3af2155c41bbf7dc463f6e78a0a7450e3cb2d6c21fe0e96a",
+      "title": "Two Ingredient Chocolate Cake !!!",
+      "score": 0.6830910444259644
+    },
+    {
+      "id": "1c46cb8649379d6a5e2d9580db1e4a8e3b55020cef2a3b8417808513e2f1710f",
+      "title": "Flourless Chocolate Cake",
+      "score": 0.6795094013214111
+    },
+    {
+      "id": "0ca810b3b0edf054bc7f59298f5da1c0d1b1b8e0ee40739b5e4b5e366cd22b8e",
+      "title": "No Egg Chocolate Pie",
+      "score": 0.6717708110809326
+    },
+    {
+      "id": "02bd130ae8e61edda62c86672ce7be848e02921017ef7e0e3aad6c55de83b575",
+      "title": "No Egg Chocolate Pie",
+      "score": 0.6629523634910583
+    },
+    {
+      "id": "165f9b0edec59ab812f591bdf7e585d3971133b99601e2c71a92ebb9892d350c",
+      "title": "Chocolate Pie",
+      "score": 0.6592935919761658
+    },
+    {
+      "id": "2d7016780735b57075a2d8f438a62d07fa7434caee5046c6850ea54592e5ff6a",
+      "title": "No Eggs Chocolate Cake",
+      "score": 0.6580742597579956
+    },
+    {
+      "id": "039738bc4b3920d42feb117114677a981b78ab7a8b33a50f78e110472327e107",
+      "title": "Flourless Chocolate Cake",
+      "score": 0.6502524614334106
+    },
+    {
+      "id": "18240af3a771e12a82e1775cef5ffc46db4b0238ed15967603337e1a7102f6e2",
+      "title": "Flourless Chocolate Cake",
+      "score": 0.6483361721038818
+    },
+    {
+      "id": "27e1ae217593bac72e50c2a7bd2b452b8bf65ba70ff10d040c3a92fcb1bf914b",
+      "title": "Chocolate Impossible Pie",
+      "score": 0.6469167470932007
+    }
+  ],
+  "q27": [
+    {
+      "id": "21f74e225cb8848e96da284ef199c6c37923170dd68788f63b98b25528a19c8b",
+      "title": "Nonfattening Sauce For Pasta",
+      "score": 0.673119306564331
+    },
+    {
+      "id": "1b3a6188b087447653c95b5fda412cfad19bd39c4949853531b5cba85cbf9fd4",
+      "title": "4 Cheese Pasta",
+      "score": 0.6686955690383911
+    },
+    {
+      "id": "36de44e2155c3069e4c21203819e891e630d85b931d81ac29ac225ff77a13f70",
+      "title": "Pasta With Fresh Tomatoes",
+      "score": 0.6678168773651123
+    },
+    {
+      "id": "0df8b445b982f98b2c8bc97e52848bc47a7cfca9e67da2fb8b64c7b84fef6b68",
+      "title": "Tomato 'n' Cheese Pasta",
+      "score": 0.6632794737815857
+    },
+    {
+      "id": "2fbd62f98efec91fd698e50580c39668cfa3f06cfd08cb2e1c812079997dc487",
+      "title": "Pasta With No-Cook Tomato-Mozzarella Sauce",
+      "score": 0.6584345102310181
+    },
+    {
+      "id": "2b242d0150d5a05a4f578de78b1b300424fff3ddb6f2ca48b91546aa60046cc7",
+      "title": "Pasta With Fresh Tomato Sauce",
+      "score": 0.6563331484794617
+    },
+    {
+      "id": "307eab1753ad35b2cfe19a7831dc8cc96f0d319ded4107420c3fe86bb3604f80",
+      "title": "Vaguely Greek Pantry Pasta",
+      "score": 0.6559185981750488
+    },
+    {
+      "id": "37baedd950b9af6d662ed6fec192ab7f072a5b2e44a5ba49ac1675c5db1b7fe8",
+      "title": "30-Minute Tomato Macaroni and Cheese",
+      "score": 0.6544158458709717
+    },
+    {
+      "id": "2332cc4f78346d22d1029e22d5a566ae03659a74d31003a8ab72dff743ec4545",
+      "title": "Tomato And Mozzarella Pasta",
+      "score": 0.6537454724311829
+    },
+    {
+      "id": "1f570040e2724b2ef08beacae97f82f4f683cb527518a16ea8686ab31442d42a",
+      "title": "Pasta With Fresh Tomatoes",
+      "score": 0.6535985469818115
+    }
+  ],
+  "q28": [
+    {
+      "id": "19dc6222e86a0ad635674fb67bbc57e84f602d9636faf2999909706b77b5b038",
+      "title": "Green Bean And Carrot Soup (Vegan, Gluten-Free)",
+      "score": 0.7442904710769653
+    },
+    {
+      "id": "0321c91b9a70f20dc556d43ee8842ba05ba1d85560454d70e7a1e3f63f171b94",
+      "title": "Vegetarian Vegetable Soup",
+      "score": 0.7441709041595459
+    },
+    {
+      "id": "02732de3549733c6e51d2dbe4d839803c1df4d53cfbbca965fffe34ea208991f",
+      "title": "Favorite Bean Soup",
+      "score": 0.738274097442627
+    },
+    {
+      "id": "27dd3f603831b80a09374efd194a069707a9f4cdc26cbd1bbab3dff013e6b845",
+      "title": "Pasta and Bean Soup",
+      "score": 0.7358208298683167
+    },
+    {
+      "id": "2f1474b1b1db40a1b25d7dbbfef9222c4be1dbfb1cebdea7ad6a5849667ed1ac",
+      "title": "Vegetarian White Bean Soup",
+      "score": 0.7339757084846497
+    },
+    {
+      "id": "3797d92ee65fab537e4b6e72d34bad10f2cfb9b1cae5809b1867febeb3a5f684",
+      "title": "Vegetable-Vegetarian Soup",
+      "score": 0.7297986745834351
+    },
+    {
+      "id": "265fbcbd8eb81a65e12b09c7818d528517a06d17f8be37c2cf17b0a8ef37ad02",
+      "title": "Almost Vegetarian Vegetable Soup",
+      "score": 0.7153548002243042
+    },
+    {
+      "id": "27db899b92a8d920b484b02dcdd603d587c1c8cb7a3eda5b335e327635ed4083",
+      "title": "Bean Soup",
+      "score": 0.7153304815292358
+    },
+    {
+      "id": "2d0ada59aae8c583694d6f2c8c58305fb51fa6a3ff6be747e7a50cce105bd1de",
+      "title": "Our Favorite Bean Soup",
+      "score": 0.7117896676063538
+    },
+    {
+      "id": "0ba61c92025c03a558b221b43721265eb4c2c926de7957d17ba15dc4a8c39174",
+      "title": "Canned Soup",
+      "score": 0.7116661071777344
+    }
+  ],
+  "q29": [
+    {
+      "id": "18240af3a771e12a82e1775cef5ffc46db4b0238ed15967603337e1a7102f6e2",
+      "title": "Flourless Chocolate Cake",
+      "score": 0.5788947343826294
+    },
+    {
+      "id": "3395fc3cf061d6152644edff9ed101ababe5eef664839cb095c6308f615d7245",
+      "title": "Apple Or Cherry Crisp",
+      "score": 0.5786094069480896
+    },
+    {
+      "id": "0e040319825f9964314deb3578e644382caa1427697872c47cb88298a4111551",
+      "title": "Chocolate Picnic Cake",
+      "score": 0.575968861579895
+    },
+    {
+      "id": "0bc32953383d4f88080ceb3376a38276b77d3f510c797e0cbb23c10fc3bb85c0",
+      "title": "Impossible Cheese Pie",
+      "score": 0.5721862316131592
+    },
+    {
+      "id": "37dfa1abe63c413c41eb91141faf6d13efeb420090a823d185827d13c5df9ccf",
+      "title": "Dump Cake",
+      "score": 0.5719033479690552
+    },
+    {
+      "id": "150e59a936afb9fb7f095a2203682b3185e627d32896e5eb15a61fd45402e26e",
+      "title": "Quick Dessert",
+      "score": 0.5712481737136841
+    },
+    {
+      "id": "1c280ec040140cd185f16353e518ebb375e2ac868eb6a42a07c1f2513a87918f",
+      "title": "Five Layer Dessert",
+      "score": 0.5693455934524536
+    },
+    {
+      "id": "2dd72b23ea271cc2a2966221519b9dceaa0754a88b41b6c2bcad8fad7b93774e",
+      "title": "Last Minute Dessert",
+      "score": 0.5686674118041992
+    },
+    {
+      "id": "23a880f15a8b409f4126911cc2bc2720c39cd5f436d29bb20c160c00f6cc3cf5",
+      "title": "Our Surprise Dessert",
+      "score": 0.5663944482803345
+    },
+    {
+      "id": "36b6bc8d4d7e51ede3ac823db59cbd9b83ece791575805675b9fcb6117751a41",
+      "title": "Easy Dessert",
+      "score": 0.5653157234191895
+    }
+  ],
+  "q30": [
+    {
+      "id": "15e6b20700dbb784faf7e678f4f02e14d186eeeeb207f9c5f1da3354ce9ea035",
+      "title": "Butter Cookies",
+      "score": 0.7396063804626465
+    },
+    {
+      "id": "0110dfcfb3570585bbb2ca1436939fb771fe1f6450027f22e44f2bffe2d76fdf",
+      "title": "Butter Cookies",
+      "score": 0.7322278618812561
+    },
+    {
+      "id": "20fe16ebdae23c9477a760511f7595fb5fb216118e6902ba9f25a88df19191dd",
+      "title": "Butter Cookies",
+      "score": 0.729865312576294
+    },
+    {
+      "id": "1ea4ab8b17e24130a12a927e4d59b32660d292ffcdf590f63812466b4540382e",
+      "title": "Butter Cookies",
+      "score": 0.7270945310592651
+    },
+    {
+      "id": "1cab728edd23c32f84ee71935334a9d2b5687d53a7edbfaac0b6382ca1254412",
+      "title": "Butter Cookies",
+      "score": 0.7270752191543579
+    },
+    {
+      "id": "0cd56d02acdc647feee880eff1046c911573768b83c613705d8e5632ef467c87",
+      "title": "Butter Cookies",
+      "score": 0.7234379053115845
+    },
+    {
+      "id": "197b3a0c60d8d610f8e0a964c238524e1ffb165ee1cddbe9330a67e81dff1cee",
+      "title": "The Only Butter Cookie Recipe You Need!",
+      "score": 0.7230730652809143
+    },
+    {
+      "id": "124c18c534d904144c191c65cb5af648b087a42033ea91e2c0b3f6616c24d39b",
+      "title": "Easy Butter Cookies",
+      "score": 0.7229057550430298
+    },
+    {
+      "id": "252b4e5f95dfa7e7108386e6566744d0f9288d72cfca2a5252d60edced7dddab",
+      "title": "Butter Cookies",
+      "score": 0.7226946949958801
+    },
+    {
+      "id": "26b1bb440f25bcf2b37c96461704497837cc02e617579133e4c55e77ae931a38",
+      "title": "Butter Cookies",
+      "score": 0.7211548686027527
+    }
+  ]
+}
