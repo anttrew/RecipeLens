@@ -65,3 +65,16 @@ right-skewed. Some documents exceed the model's
 maximum sequence length.
 
 Formal relevance evaluation is pending.
+
+## Relevance annotation
+
+- Queries: 30
+- Query categories: 6
+- Pooling depth: 10
+- Query-document pairs: 577
+- Unique documents: 572
+- Relevance scale: 0, 1, 2
+- Annotation: AI-assisted heuristic labeling
+- Human verification: pending
+- Retrieval method and rank hidden during annotation
+- Annotation order randomized with seed 42
