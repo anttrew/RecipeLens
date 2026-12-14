@@ -60,7 +60,16 @@ if __name__ == "__main__":
     queries = load_queries()
     qrels = load_qrels()
 
-    methods = ["bm25", "dense", "hybrid"]
+    methods = [
+        "bm25",
+        "dense",
+        "hybrid",
+        "flat",
+        "pca_128",
+        "ivf_64",
+        "fp32",
+        "int8"
+        ]
 
     results = pd.concat(
         [evaluate(method, queries, qrels) for method in methods],
