@@ -115,3 +115,39 @@ Next experiment:
 
 Analyze embedding structure and investigate
 dimensionality reduction using PCA.
+
+## Experiment 4: PCA dimensionality reduction
+
+PCA was fitted on 50,000 randomly sampled embeddings.
+Exact search was evaluated over all 500,000 documents.
+
+| Dimensions | Variance | Recall@10 | Latency, ms | Memory, MiB |
+|------------|----------|-----------|-------------|-------------|
+| 384 | 1.0000 | 1.0000 | 31.1145 | 732.42 |
+| 256 | 0.9884 | 0.7900 | 19.3247 | 488.28 |
+| 128 | 0.8985 | 0.6300 | 12.8816 | 244.14 |
+| 64  | 0.7380 | 0.4433 | 5.1821  | 122.07 |
+| 32  | 0.5627 | 0.2867 | 2.0603  | 61.04  |
+
+High explained variance does not necessarily preserve
+nearest-neighbor rankings.
+
+## Experiment 5: ANN index comparison
+
+Dataset: 500,000 embeddings, 384 dimensions.
+Hardware: AMD Ryzen 5 7535HS, 6 CPU threads.
+
+| Index | Recall@10 | Latency, ms | Size, MiB |
+|-------|-----------|-------------|-----------|
+| FlatIP   | 1.0000 | 30.8703 | 732.42 |
+| IVF-8    | 0.8300 | 0.8352  | 736.99 |
+| IVF-32   | 0.9533 | 20.8400 | 736.99 |
+| IVF-64   | 0.9800 | 6.4918  | 736.99 |
+| HNSW-32  | 0.7833 | 0.1270  | 801.22 |
+| HNSW-64  | 0.8533 | 5.3522  | 801.22 |
+| HNSW-128 | 0.8833 | 7.6360  | 801.22 |
+
+IVF-64 is the preliminary preferred configuration
+due to its high nearest-neighbor recall.
+
+Latency measurements require repeated runs.
