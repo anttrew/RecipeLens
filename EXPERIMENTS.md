@@ -40,3 +40,28 @@
 ### Quality evaluation
 
 Pending relevance annotation.
+
+## Experiment 2: Dense retrieval
+
+- Model: all-MiniLM-L6-v2
+- Hardware: NVIDIA Tesla T4
+- Corpus size: 500,000 documents
+- Embedding dimension: 384
+- Maximum sequence length: 256
+- Inference precision: FP16
+- Storage precision: FP32
+- Similarity: cosine
+- Search: exhaustive
+- Evaluation queries: 30
+- Retrieved documents per query: 10
+
+### Observations
+
+Dense retrieval produces more relevant-looking
+results for several title-based queries than BM25.
+
+The document token length distribution is
+right-skewed. Some documents exceed the model's
+maximum sequence length.
+
+Formal relevance evaluation is pending.
