@@ -1,0 +1,42 @@
+
+# Experiments
+
+## Experiment 1: BM25 baseline
+
+### Configuration
+
+- Corpus: 500,000 recipes
+- Queries: 30
+- Implementation: bm25s 0.3.17
+- BM25 variant: Lucene
+- k1: 1.5
+- b: 0.75
+- Top-k: 10
+- English stopword removal
+
+### Hardware
+
+- CPU: AMD Ryzen 5 7535HS
+- RAM: approximately 7 GiB
+- OS: Fedora Linux
+- Python: 3.12.16
+
+### Performance
+
+- Index build time (run 1): 32.84 s
+- Index build time (run 2): 31.68 s
+- Peak process RAM: 2.73 GiB
+- Total execution time: 33.69 s
+
+### Preliminary observations
+
+- Lexical matching does not always capture query intent.
+- Recipes mentioning the requested dish may outrank
+  recipes for the dish itself.
+- French onion soup and chocolate chip cookies
+  illustrate this limitation.
+- Both runs produced identical rankings.
+
+### Quality evaluation
+
+Pending relevance annotation.
