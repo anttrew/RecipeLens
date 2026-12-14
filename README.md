@@ -25,7 +25,8 @@ The final pipeline achieves a mean search latency of 1.09 seconds on a CPU.
 ```bash
 uv venv
 source .venv/bin/activate
-uv pip install -r requirements.txt
+uv pip install -r requirements.txt \
+    --index-strategy unsafe-best-match
 ```
 
 ## Usage
