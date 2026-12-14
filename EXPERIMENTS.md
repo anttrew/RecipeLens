@@ -151,3 +151,37 @@ IVF-64 is the preliminary preferred configuration
 due to its high nearest-neighbor recall.
 
 Latency measurements require repeated runs.
+
+## Experiment 6: Dynamic INT8 quantization
+
+Model: all-MiniLM-L6-v2.
+Hardware: AMD Ryzen 5 7535HS, CPU, 6 threads.
+Sample: 1,000 randomly selected recipes.
+Evaluation: 30 search queries.
+
+| Metric | FP32 | INT8 |
+|--------|------|------|
+| Model size, MiB | 86.6832 | 55.9143 |
+| Encoding time, s | 14.4757 | 10.4893 |
+| Documents per second | 69.0812 | 95.3348 |
+| Query batch time, s | 0.0245 | 0.0186 |
+| Mean cosine similarity | 1.0000 | 0.9171 |
+| Recall@10 | 1.0000 | 0.7000 |
+
+Observations:
+
+- Model size decreased by 35.5%.
+- Document encoding throughput increased by 38.0%.
+- Quantization changes embedding geometry.
+- Only 70% of the original top-10 neighbors
+  are preserved.
+
+Limitations:
+
+- Only linear layers were quantized.
+- Encoding was evaluated on 1,000 documents.
+- Corpus embeddings remained unchanged.
+- Retrieval evaluates query-side quantization.
+- Nearest-neighbor recall does not directly
+  measure document relevance.
+- The quantization API is deprecated.
