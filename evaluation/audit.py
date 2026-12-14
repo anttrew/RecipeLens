@@ -3,8 +3,8 @@ import pandas as pd
 import streamlit as st
 from pathlib import Path
 
-POOL = Path("data/golden_set/annotation_pool.csv")
-OUTPUT = Path("data/golden_set/annotations.csv")
+POOL = Path("data/golden_set/audit.csv")
+OUTPUT = Path("data/golden_set/audit_completed.csv")
 
 st.set_page_config(
     page_title="RecipeLens Annotation",
