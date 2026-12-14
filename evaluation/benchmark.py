@@ -84,7 +84,8 @@ if __name__ == "__main__":
         "pq_96",
         "ivfpq_8",
         "ivfpq_32",
-        "ivfpq_64"
+        "ivfpq_64",
+        "final_pipeline"
     ]
 
     methods += [

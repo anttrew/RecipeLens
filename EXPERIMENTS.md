@@ -1,187 +1,153 @@
-
 # Experiments
 
-## Experiment 1: BM25 baseline
+## 1. Dataset
 
-### Configuration
+The ReciFine dataset contains approximately 2.23 million recipes. After validation and exact deduplication, 500,000 documents were sampled for the experiments.
 
-- Corpus: 500,000 recipes
-- Queries: 30
-- Implementation: bm25s 0.3.17
-- BM25 variant: Lucene
-- k1: 1.5
-- b: 0.75
-- Top-k: 10
-- English stopword removal
+The sample preserves the source distribution, average document length and ingredient count of the original dataset.
 
-### Hardware
+Each document contains a title, ingredients and cooking directions.
 
-- CPU: AMD Ryzen 5 7535HS
-- RAM: approximately 7 GiB
-- OS: Fedora Linux
-- Python: 3.12.16
+## 2. Evaluation
 
-### Performance
+The evaluation set contains 30 English queries divided into six categories:
 
-- Index build time (run 1): 32.84 s
-- Index build time (run 2): 31.68 s
-- Peak process RAM: 2.73 GiB
-- Total execution time: 33.69 s
+- Recipe titles
+- Ingredients
+- Cooking methods
+- Equipment
+- Semantic queries
+- Negative constraints
 
-### Preliminary observations
+Relevance was assessed on a three-level scale: 0 (irrelevant), 1 (partially relevant), and 2 (highly relevant).
 
-- Lexical matching does not always capture query intent.
-- Recipes mentioning the requested dish may outrank
-  recipes for the dish itself.
-- French onion soup and chocolate chip cookies
-  illustrate this limitation.
-- Both runs produced identical rankings.
+The final pooled evaluation set contains 1,868 query-document judgments.
 
-### Quality evaluation
+Metrics: nDCG@10, MAP@10, MRR@10 and Precision@10.
 
-Pending relevance annotation.
+## 3. Retrieval methods
 
-## Experiment 2: Dense retrieval
+The following methods were evaluated:
 
-- Model: all-MiniLM-L6-v2
-- Hardware: NVIDIA Tesla T4
-- Corpus size: 500,000 documents
-- Embedding dimension: 384
-- Maximum sequence length: 256
-- Inference precision: FP16
-- Storage precision: FP32
-- Similarity: cosine
-- Search: exhaustive
-- Evaluation queries: 30
-- Retrieved documents per query: 10
+- TF-IDF with cosine similarity
+- BM25
+- Dense retrieval with all-MiniLM-L6-v2
+- Reciprocal Rank Fusion
+- Cross-encoder reranking
 
-### Observations
+Dense retrieval uses normalized 384-dimensional embeddings. Hybrid retrieval combines lexical and dense top-100 candidates using RRF with k=60.
 
-Dense retrieval produces more relevant-looking
-results for several title-based queries than BM25.
+## 4. Embedding analysis and dimensionality reduction
 
-The document token length distribution is
-right-skewed. Some documents exceed the model's
-maximum sequence length.
+PCA was fitted on 50,000 document embeddings.
 
-Formal relevance evaluation is pending.
+| Dimensions | Explained variance | Index size, MiB | Recall@10 |
+|---:|---:|---:|---:|
+| 384 | 100% | 732.4 | 1.000 |
+| 256 | 98.84% | 488.3 | 0.790 |
+| 128 | 89.85% | 244.1 | 0.630 |
+| 64 | 73.80% | 122.1 | 0.443 |
+| 32 | 56.27% | 61.0 | 0.287 |
 
-## Relevance annotation
+Dimensionality reduction decreases memory consumption but changes nearest-neighbor rankings. PCA was not selected for the final pipeline.
 
-- Queries: 30
-- Query categories: 6
-- Pooling depth: 10
-- Query-document pairs: 577
-- Unique documents: 572
-- Relevance scale: 0, 1, 2
-- Annotation: AI-assisted heuristic labeling
-- Human verification: pending
-- Retrieval method and rank hidden during annotation
-- Annotation order randomized with seed 42
+## 5. Vector index optimization
 
-## Experiment 3: Retrieval quality comparison
+Flat, IVF-Flat, HNSW, PQ and IVF-PQ indexes were evaluated.
 
-Corpus: 500,000 recipes.
-Evaluation: 30 queries across 6 categories.
-Relevance judgments: 577 query-document pairs.
-Annotation: AI-assisted, preliminary.
+| Index | Recall@10 | Search time, ms | Size, MiB |
+|---|---:|---:|---:|
+| Flat | 1.000 | 29.49 | 732.4 |
+| IVF-32 | 0.953 | 2.80 | 737.0 |
+| IVF-64 | 0.980 | 4.99 | 737.0 |
+| HNSW-128 | 0.893 | 0.31 | 801.2 |
+| IVF-PQ-32 | 0.547 | 0.57 | 27.8 |
 
-| Method | nDCG@10 | MAP@10 | MRR@10 | P@10 |
-|--------|---------|--------|--------|------|
-| BM25   | 0.5895  | 0.5855 | 0.7972 | 0.6500 |
-| Dense  | 0.7781  | 0.7863 | 0.8819 | 0.8067 |
-| Hybrid | 0.7179  | 0.6975 | 0.8344 | 0.7500 |
+Recall measures overlap with exact dense retrieval rather than human relevance.
 
-Observations:
+IVF-Flat provides a favorable speed-quality trade-off. IVF-PQ substantially reduces index size but has lower nearest-neighbor recall.
 
-- Dense retrieval improves nDCG@10 by 32.0%
-  relative to BM25.
-- Dense retrieval performs particularly well
-  on title and semantic queries.
-- Hybrid retrieval performs best on ingredient
-  and cooking method queries.
-- All methods struggle with constraint-based queries.
-- RRF does not outperform dense retrieval overall.
-- All retrieved documents have relevance judgments.
+## 6. Model quantization
 
-Limitations:
-
-- Preliminary AI-assisted relevance judgments.
-- Only five queries per category.
-- Shallow pooling depth.
-- Human verification is pending.
-
-Next experiment:
-
-Analyze embedding structure and investigate
-dimensionality reduction using PCA.
-
-## Experiment 4: PCA dimensionality reduction
-
-PCA was fitted on 50,000 randomly sampled embeddings.
-Exact search was evaluated over all 500,000 documents.
-
-| Dimensions | Variance | Recall@10 | Latency, ms | Memory, MiB |
-|------------|----------|-----------|-------------|-------------|
-| 384 | 1.0000 | 1.0000 | 31.1145 | 732.42 |
-| 256 | 0.9884 | 0.7900 | 19.3247 | 488.28 |
-| 128 | 0.8985 | 0.6300 | 12.8816 | 244.14 |
-| 64  | 0.7380 | 0.4433 | 5.1821  | 122.07 |
-| 32  | 0.5627 | 0.2867 | 2.0603  | 61.04  |
-
-High explained variance does not necessarily preserve
-nearest-neighbor rankings.
-
-## Experiment 5: ANN index comparison
-
-Dataset: 500,000 embeddings, 384 dimensions.
-Hardware: AMD Ryzen 5 7535HS, 6 CPU threads.
-
-| Index | Recall@10 | Latency, ms | Size, MiB |
-|-------|-----------|-------------|-----------|
-| FlatIP   | 1.0000 | 30.8703 | 732.42 |
-| IVF-8    | 0.8300 | 0.8352  | 736.99 |
-| IVF-32   | 0.9533 | 20.8400 | 736.99 |
-| IVF-64   | 0.9800 | 6.4918  | 736.99 |
-| HNSW-32  | 0.7833 | 0.1270  | 801.22 |
-| HNSW-64  | 0.8533 | 5.3522  | 801.22 |
-| HNSW-128 | 0.8833 | 7.6360  | 801.22 |
-
-IVF-64 is the preliminary preferred configuration
-due to its high nearest-neighbor recall.
-
-Latency measurements require repeated runs.
-
-## Experiment 6: Dynamic INT8 quantization
-
-Model: all-MiniLM-L6-v2.
-Hardware: AMD Ryzen 5 7535HS, CPU, 6 threads.
-Sample: 1,000 randomly selected recipes.
-Evaluation: 30 search queries.
+Dynamic INT8 quantization was applied to the linear layers of the MiniLM query encoder.
 
 | Metric | FP32 | INT8 |
-|--------|------|------|
-| Model size, MiB | 86.6832 | 55.9143 |
-| Encoding time, s | 14.4757 | 10.4893 |
-| Documents per second | 69.0812 | 95.3348 |
-| Query batch time, s | 0.0245 | 0.0186 |
-| Mean cosine similarity | 1.0000 | 0.9171 |
-| Recall@10 | 1.0000 | 0.7000 |
+|---|---:|---:|
+| Model size, MiB | 86.68 | 55.91 |
+| Encoding throughput, docs/s | 69.08 | 95.33 |
+| Single-query encoding, ms | 7.94 | 3.36 |
 
-Observations:
+The existing document embeddings were retained. Therefore, the retrieval experiments evaluate query-side quantization rather than full-corpus INT8 encoding.
 
-- Model size decreased by 35.5%.
-- Document encoding throughput increased by 38.0%.
-- Quantization changes embedding geometry.
-- Only 70% of the original top-10 neighbors
-  are preserved.
+## 7. Retrieval quality
 
-Limitations:
+| Method | nDCG@10 | MAP@10 | MRR@10 |
+|---|---:|---:|---:|
+| TF-IDF | 0.5055 | 0.5759 | 0.9037 |
+| BM25 | 0.5525 | 0.5651 | 0.7972 |
+| Dense | 0.7382 | 0.7702 | 0.8819 |
+| Hybrid RRF | 0.7083 | 0.7374 | 0.8722 |
+| Hybrid + CE-20 | 0.7478 | 0.7730 | 0.9167 |
+| Hybrid + CE-50 | 0.7917 | 0.8065 | 0.9000 |
+| Hybrid + CE-100 | 0.7939 | 0.8110 | 0.9000 |
+| Final pipeline | 0.7877 | 0.8086 | 0.9000 |
 
-- Only linear layers were quantized.
-- Encoding was evaluated on 1,000 documents.
-- Corpus embeddings remained unchanged.
-- Retrieval evaluates query-side quantization.
-- Nearest-neighbor recall does not directly
-  measure document relevance.
-- The quantization API is deprecated.
+Cross-encoder reranking improves average ranking quality. Reranking 50 candidates provides nearly the same observed nDCG as reranking 100 candidates.
+
+## 8. Statistical analysis
+
+Paired permutation tests and bootstrap confidence intervals were computed using 10,000 iterations. Holm correction was applied to multiple comparisons.
+
+Statistically significant improvements after correction include:
+
+- Dense retrieval over BM25: p = 0.0187
+- BM25 with cross-encoder over BM25: p = 0.0012
+- CE-50 over CE-20: p = 0.0320
+
+The difference between CE-50 and CE-100 was not statistically significant. This does not establish statistical equivalence.
+
+## 9. Error analysis
+
+Negative constraints remain the most challenging query category.
+
+For example, the query "Pasta with cheese but without tomatoes" retrieves recipes containing tomatoes.
+
+Cross-encoder reranking substantially improves the query "No-bake chocolate dessert", increasing nDCG@10 from 0 to 0.9368.
+
+Broad semantic queries sometimes perform better with dense retrieval alone.
+
+## 10. Final pipeline
+
+The final application combines:
+
+- BM25 top-100 retrieval
+- INT8 MiniLM query encoding
+- IVF-Flat with nprobe=32
+- RRF fusion
+- Cross-encoder reranking of 50 candidates
+- Top-10 output
+
+End-to-end latency was measured on 30 queries using a Ryzen 5 7535HS CPU.
+
+| Component | Mean latency, ms |
+|---|---:|
+| BM25 | 54.71 |
+| Dense retrieval | 26.28 |
+| RRF | 0.21 |
+| Cross-encoder | 1008.56 |
+| Total | 1089.77 |
+
+P95 latency: 1696.93 ms.
+
+The final pipeline achieves nDCG@10 of 0.7877, representing a 42.6% relative improvement over BM25.
+
+## 11. Limitations
+
+- The evaluation contains only 30 queries.
+- Relevance judgments are predominantly AI-assisted and have not undergone a completed independent human audit.
+- Relevance is evaluated using pooled judgments.
+- Configuration selection and evaluation use the same query set.
+- Negative ingredient and cooking constraints are not explicitly enforced.
+- Quantization was evaluated primarily on the query encoder.
+
+Detailed experimental outputs are available in the `results/` directory.
