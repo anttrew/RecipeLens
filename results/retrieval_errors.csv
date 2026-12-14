@@ -1,0 +1,40 @@
+query_id,query,category,rank,doc_id,title,relevance
+q27,Pasta with cheese but without tomatoes,constraints,1,2fbd62f98efec91fd698e50580c39668cfa3f06cfd08cb2e1c812079997dc487,Pasta With No-Cook Tomato-Mozzarella Sauce,0
+q27,Pasta with cheese but without tomatoes,constraints,2,1187334e7285b2f87e05044a244d166e640488dd2df3d0fb597761721f7996a7,Pasta with Tomatoes and Goat Cheese,0
+q27,Pasta with cheese but without tomatoes,constraints,3,23b0ce263652aeac50fdd4277cecd9404cf09e836bd686ed6b3ef3b6a6653842,"Pasta with Tomatoes, Summer & Winter",0
+q27,Pasta with cheese but without tomatoes,constraints,4,364fdf11c1665cfc694d95ae741b4f861e2d390d6812c1d87933dcc3fc266980,Pasta With Tomatoes And Four Cheeses,0
+q27,Pasta with cheese but without tomatoes,constraints,5,19c1e7b53a53eda4f92a60956d0cc096ed3f09eb12b22a50336ba0c80d0592d6,Baked Pasta & Cheese With Tomatoes,0
+q27,Pasta with cheese but without tomatoes,constraints,6,0df8b445b982f98b2c8bc97e52848bc47a7cfca9e67da2fb8b64c7b84fef6b68,Tomato 'n' Cheese Pasta,0
+q27,Pasta with cheese but without tomatoes,constraints,7,1f570040e2724b2ef08beacae97f82f4f683cb527518a16ea8686ab31442d42a,Pasta With Fresh Tomatoes,0
+q27,Pasta with cheese but without tomatoes,constraints,8,0d9e078adbc98fda307c2f362fc65351d9aca3e10fe03b53dbd528dfb6da7ef8,Pasta With Fresh Summer  Tomatoes,0
+q27,Pasta with cheese but without tomatoes,constraints,9,0c0835fd0fb1e84817743fbd7faf89640cea02370a5240f1343f7ea8045b3331,Pasta with Sun-Dried Tomato Pesto,0
+q27,Pasta with cheese but without tomatoes,constraints,10,334469d48c8892b9e36526d20c209333789710f5b898077917d5a2613a37e04f,Pasta with 4 Cheeses and Spinach,0
+q29,Dessert that does not require an oven,constraints,1,1ee5cab9040d43c276630ee202e852c1d8980889347a3fd410e9f8b4db657399,Cherry Dessert,0
+q29,Dessert that does not require an oven,constraints,2,2dc9cfda31155dae697f6ea5223248cb225c6b4929d923acb5b88a3a3ad57bcc,Four Layer Dessert,0
+q29,Dessert that does not require an oven,constraints,3,39026bb1f2f054230f444b2560509f52b7f7b2162cb8e30ceefbcb6aa1ae7064,Sharon's Marvelous Meringue Dessert,0
+q29,Dessert that does not require an oven,constraints,4,352e11ce09de8c96e61dceb12eb4c951a331186062ce4a04b840e11cea256f7b,Berry Dessert or Any Fruit,0
+q29,Dessert that does not require an oven,constraints,5,37e710e09c989328d24fec9d61e4d44c10a88205e8d3c054e6170f6584b60788,Cinnamon Cake,0
+q29,Dessert that does not require an oven,constraints,6,2237ff1d63fb2e6fab073d48a5d552447eee81b4bf7a286c9b2c791043559760,Dessert,0
+q29,Dessert that does not require an oven,constraints,7,017f87f5a6e30dde285434f04e565033b4e999d310908b54c0902f56a847361c,Quick Dessert,0
+q29,Dessert that does not require an oven,constraints,8,2dd72b23ea271cc2a2966221519b9dceaa0754a88b41b6c2bcad8fad7b93774e,Last Minute Dessert,0
+q29,Dessert that does not require an oven,constraints,9,18240af3a771e12a82e1775cef5ffc46db4b0238ed15967603337e1a7102f6e2,Flourless Chocolate Cake,0
+q29,Dessert that does not require an oven,constraints,10,150e59a936afb9fb7f095a2203682b3185e627d32896e5eb15a61fd45402e26e,Quick Dessert,0
+q25,A simple homemade dinner for the whole family,semantic,1,099bed52c94b0ce313433ac9361d49dfc6832837925686fefbe6b5efc6f2938c,Ore Dinner Hot Rolls(For A Big Family!),0
+q25,A simple homemade dinner for the whole family,semantic,3,2fc8e46fd49726d70c2a98341b772099d755581f602676a12c6b9cbc41f10432,Family Dinner Dilemmas Solved,0
+q25,A simple homemade dinner for the whole family,semantic,7,116278cbb9c94cd4b2fdf6ca5be1437c28ff548be8af0757bc5f326e0d9eae3c,Recipe For A Happy Family,0
+q25,A simple homemade dinner for the whole family,semantic,8,33256a072509cb06179ed7970a8c199a793e6ce6e76654c13b8b19babfa824e8,Easy Homemade Ice Cream,0
+q25,A simple homemade dinner for the whole family,semantic,9,0d3f34cafcedda80e2d914e52d8f57109e729cb1adc35813b06a3f85812ec716,Bacon-Spinach Mac & Cheese,0
+q30,Homemade cookies without butter,constraints,1,2ce7fdfddcd67ea0fe5faefd4206e8773f688c24ab753e099a67a16d5778c88e,Cookies Without Baking Soda/Powder,0
+q30,Homemade cookies without butter,constraints,4,2ce4d058f6686f720a2779e49a5cbcf1b8f6659cae00950b024dbf0b7c113427,Easiest Butter Cookies!!!,0
+q30,Homemade cookies without butter,constraints,5,0e6b613c2ae6c784b13a91c0be186d868fd40ac5a7178b8dbc2089d43d32c424,Homemade Samoas Girl Scout Cookies,0
+q30,Homemade cookies without butter,constraints,6,34fbf509d8560c78a4e7125bc8f915a5fb9d035f38edb9b07f8d4c7abb422d4c,Butter Cookies,0
+q30,Homemade cookies without butter,constraints,7,19c4b12c7355c09f624f191e19a77258061f3b26aa820092d480c636edaf726b,Butter Cookies,0
+q30,Homemade cookies without butter,constraints,9,26b1bb440f25bcf2b37c96461704497837cc02e617579133e4c55e77ae931a38,Butter Cookies,0
+q30,Homemade cookies without butter,constraints,10,197b3a0c60d8d610f8e0a964c238524e1ffb165ee1cddbe9330a67e81dff1cee,The Only Butter Cookie Recipe You Need!,0
+q26,Chocolate dessert without eggs,constraints,3,2b16b98d3e57610bc511ee4152af5110f61cfd413af8424b6c3ed9beca4eeda4,Banana-Chocolate Dessert Shells,0
+q26,Chocolate dessert without eggs,constraints,4,1ef6c2cb0e4abd8daa2377609e8826d6cb7f0c07da95325084a14155f947c7c4,Apple Dessert(Simple And Good--Like Pie Without A Crust.),0
+q26,Chocolate dessert without eggs,constraints,5,0e54e4f2102adbd52203929c93c24961f62a25f093de3a6d939d7648f110eff7,Chocolate Dessert With Raspberry Sauce,0
+q26,Chocolate dessert without eggs,constraints,6,298bcab77b04ec42c4ea2c6873214ed6c9dd553e9d61a3a19050b2efdc4d4038,Chocolate Chip Bundt Cake,0
+q26,Chocolate dessert without eggs,constraints,7,2560044ac1656dc23d4b6b132bc2b21c26502cb48d8f876a9c6ea910436db062,Chocolate Dessert,0
+q26,Chocolate dessert without eggs,constraints,8,35fb9d8f4c072def9c2fe07189e3de5cb76fb6e46ff5bda7404f1df523f74079,Emergency Chocolate Dessert,0
+q26,Chocolate dessert without eggs,constraints,10,32d1c1d5f95abe508f604d3444ef0c66a54f5c01393e7c90a00a38fb80951fbb,Chocolate Dessert Cake,0
