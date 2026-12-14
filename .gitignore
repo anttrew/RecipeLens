@@ -13,3 +13,4 @@ data/processed/
 *.pt
 
 .env
+.venv-old/
